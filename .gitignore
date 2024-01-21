@@ -17,7 +17,6 @@ puppet/modules
 Puppetfile.lock
 .tmp/*
 *.vscode
-.env
 phpunit.xml
 phpspec.yml
 phinx.yml
@@ -64,3 +63,5 @@ dist/*
 # Test Coverage
 coverage
 .phpunit.result.cache
+config.bat
+node_modules
